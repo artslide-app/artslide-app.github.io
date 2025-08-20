@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.archonlabs.artslide",
+      "sha256_cert_fingerprints":
+        ["6B:E4:10:47:30:D3:5F:85:3E:BA:30:EF:FE:74:AF:FC:BF:4B:99:D9:D9:9F:51:CD:E3:0E:7A:23:52:B3:0C:25"]
+    }
+  }
+]
